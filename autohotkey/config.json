@@ -1,0 +1,9 @@
+{
+  "enabled": 1,
+  "fontFamily": "Arial_tay",
+  "fontFilePath": "D:\\autohotkey\\fonts\\Arial_tay.ttf",
+  "learningMode": 1,
+  "maxCandidates": 9,
+  "reloadDictionaryHotkey": "^!r",
+  "toggleHotkey": "^!n"
+}

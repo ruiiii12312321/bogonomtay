@@ -1,0 +1,21 @@
+﻿{
+  "backupId": "20260604165016",
+  "createdAt": "20260604165016",
+  "files": [
+    {
+      "mtime": "20260604165013",
+      "path": "D:\\autohotkey\\backups\\20260604165016\\config.json",
+      "rel": "config.json",
+      "sha256": "27d7ee9609c459b44434ced911c29932d249f5a88b593c87717be13a306f898e",
+      "size": 550
+    },
+    {
+      "mtime": "20260604163109",
+      "path": "D:\\autohotkey\\backups\\20260604165016\\dictionary.json",
+      "rel": "dictionary.json",
+      "sha256": "7cabb900ad6a856987d98c332a2cc1a2b8be1d9159b78089a5e829aad472fcb3",
+      "size": 5311
+    }
+  ],
+  "user": "Admin"
+}

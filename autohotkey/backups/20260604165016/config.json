@@ -1,0 +1,26 @@
+﻿{
+  "backupFiles": [
+    "config.json",
+    "dictionary.json"
+  ],
+  "backupLastTime": "",
+  "cleanupBaselineTime": "20260604165013",
+  "enabled": 0,
+  "learningMode": 1,
+  "maxCandidates": 9,
+  "reloadDictionaryHotkey": "^!r",
+  "toggleHotkey": "^!n",
+  "uiFontFallbacks": [
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    "Microsoft JhengHei UI",
+    "Microsoft JhengHei",
+    "SimSun",
+    "MS Gothic",
+    "Meiryo",
+    "Arial Unicode MS"
+  ],
+  "uiFontFile": "D:\\dowload\\Arial_Tay.ttf",
+  "uiFontName": "Segoe UI",
+  "uiFontSize": 12
+}
